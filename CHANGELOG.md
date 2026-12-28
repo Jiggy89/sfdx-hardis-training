@@ -3,6 +3,11 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-28
+
+- Lab 3.7: the step that starts the retrofit names the question as the screen asks it, **What type of User Story do you want to create?**.
+- The Mega-Linter check of a Pull Request no longer fails when a file schema cannot be downloaded.
+
 ## 2026-12-13
 
 - Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the grip that drags an org to another place in the list, and the menu next to **New group**.
